@@ -1,0 +1,5 @@
+Diabetic Retinopathy Report
+Time: 2025-07-31 19:07:39.426018
+Predicted Risk Level: Mild
+Risk Percentage: 25%
+Uploaded File: Screenshot 2025-07-27 193559.png
